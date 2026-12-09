@@ -1,20 +1,20 @@
 {
-  "name": "onnxslim",
-  "package": "onnxslim",
-  "version": "1.0.0",
-  "title": "مكتبة onnxslim — مكتبة onnxslim للغة APL للغة APL",
-  "description": "مكتبة onnxslim للغة APL. كلمات عربية للغة APL تلف حزمة onnxslim.",
-  "entry": "onnxslim_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "onnxslim"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "onnxslim"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-onnxslim"
+ "name": "onnxslim",
+ "package": "onnxslim",
+ "version": "1.0.0",
+ "title": "مكتبة onnxslim للغة APL",
+ "description": "مكتبة onnxslim للغة APL. كلمات عربية للغة APL تلف حزمة onnxslim.",
+ "entry": "onnxslim_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "onnxslim"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "onnxslim"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-onnxslim"
 }
