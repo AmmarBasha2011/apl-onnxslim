@@ -3,7 +3,7 @@
  "package": "onnxslim",
  "version": "1.0.0",
  "title": "مكتبة onnxslim للغة APL",
- "description": "مكتبة onnxslim للغة APL. كلمات عربية للغة APL تلف حزمة onnxslim.",
+ "description": "تحسين نماذج ONNX بأسماء عربية: إزالة الشيفرة الميتة والوسائط.",
  "entry": "onnxslim_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
